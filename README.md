@@ -34,7 +34,7 @@ In review: transit backend & monitoring improvements in [OneBusAway](https://git
 
 <!-- PRS:BEGIN -->
 <details>
-<summary><strong>Upstream pull requests from @playlikeboy</strong> — 56 merged · 46 in review (+0 draft) · 26 issues filed (updated 2026-11-28, refreshed automatically)</summary>
+<summary><strong>Upstream pull requests from @playlikeboy</strong> — 56 merged · 46 in review (+0 draft) · 26 issues filed (updated 2026-11-29, refreshed automatically)</summary>
 
 <br>
 
