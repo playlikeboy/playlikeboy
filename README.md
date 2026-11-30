@@ -23,10 +23,10 @@ Software engineer and founder. B.Tech CSE at BIT Mesra (graduating May 2028), Te
 
 I contribute production fixes, performance improvements, API correctness work, and regression tests to projects I do not maintain.
 
-| Measure | Public GitHub snapshot · 29 Nov 2026 |
+| Measure | Public GitHub snapshot · 30 Nov 2026 |
 |---|---:|
-| Merged PRs across all public repositories (`author:playlikeboy is:pr is:merged`) | **80** |
-| Merged PRs in the upstream contribution tracker | **56** |
+| Merged PRs across all public repositories (`author:playlikeboy is:pr is:merged`) | **97** |
+| Merged PRs in the upstream contribution tracker | **52** |
 
 The overall total includes PRs in my own and affiliated project repositories. The upstream tracker is a narrower measure of work accepted by other projects. These activity counts are **not a claim of Claude for OSS eligibility**; Anthropic applies its own 12-month, repository-ownership, and contribution-quality criteria. See the [Claude for OSS terms](https://www.anthropic.com/claude-for-oss-terms).
 
@@ -34,16 +34,16 @@ The overall total includes PRs in my own and affiliated project repositories. Th
 
 | Project | Selected pull requests |
 |---|---|
-| **[OneBusAway](https://github.com/OneBusAway)** | [maglev #2237](https://github.com/OneBusAway/maglev/pull/2237) — memoized GTFS block/trip lookups, reducing the tested arrivals query count from 426 to 176; [watchdog #423](https://github.com/OneBusAway/watchdog/pull/423) — fixed DST edge cases in trip classification and clarified trip lookup states; [wayfinder #746](https://github.com/OneBusAway/wayfinder/pull/746) — displayed intermediate transit stops from OTP 2.x; [wayfinder #730](https://github.com/OneBusAway/wayfinder/pull/730) — added visible search-failure feedback and retry handling; [sidecar #87](https://github.com/OneBusAway/sidecar/pull/87) — fixed deployment configuration and Android push setup. |
-| **[Stratus](https://github.com/stratus-emulator/stratus)** | [#32](https://github.com/stratus-emulator/stratus/pull/32) — implemented DynamoDB `ConsumedCapacity` reporting across reads, writes, batches and transactions; [#34](https://github.com/stratus-emulator/stratus/pull/34) — implemented S3 bucket tagging with AWS SDK end-to-end tests. |
+| **[OneBusAway](https://github.com/OneBusAway)** | [maglev #2237](https://github.com/OneBusAway/maglev/pull/2237) — memoized GTFS block/trip lookups, reducing the tested arrivals query count from 426 to 176; [watchdog #423](https://github.com/OneBusAway/watchdog/pull/423) — fixed DST edge cases in trip classification and clarified trip lookup states; [wayfinder #746](https://github.com/OneBusAway/wayfinder/pull/746) — displayed intermediate transit stops from OTP 2.x; [wayfinder #730](https://github.com/OneBusAway/wayfinder/pull/730) — added visible search-failure feedback and retry handling; [sidecar #87](https://github.com/OneBusAway/sidecar/pull/87) — fixed deployment configuration and Android push setup; [go-gtfs #74](https://github.com/OneBusAway/go-gtfs/pull/74), [#75](https://github.com/OneBusAway/go-gtfs/pull/75), [#76](https://github.com/OneBusAway/go-gtfs/pull/76) — linked descriptor-less vehicle positions to trips, defaulted empty route colors, interpolated between equal-time timepoints; [sidecar #92](https://github.com/OneBusAway/sidecar/pull/92), [#93](https://github.com/OneBusAway/sidecar/pull/93), [#115](https://github.com/OneBusAway/sidecar/pull/115) — Tampa Bay region 0 export, alert translation validation, headsign fallback; [watchdog #478](https://github.com/OneBusAway/watchdog/pull/478) — retired renamed metric series; [wayfinder #728](https://github.com/OneBusAway/wayfinder/pull/728) — subway and cable-car leg icons. |
+| **[Stratus](https://github.com/stratus-emulator/stratus)** | [#32](https://github.com/stratus-emulator/stratus/pull/32) — implemented DynamoDB `ConsumedCapacity` reporting across reads, writes, batches and transactions; [#34](https://github.com/stratus-emulator/stratus/pull/34) — implemented S3 bucket tagging with AWS SDK end-to-end tests; [#23](https://github.com/stratus-emulator/stratus/pull/23) — rejected DynamoDB reserved words in expressions. |
 | **[Preact](https://github.com/preactjs/preact)** | [#5387](https://github.com/preactjs/preact/pull/5387) — added missing typed capture variants for toggle, dialog and command events. |
-| **[Editor.js](https://github.com/codex-team/editor.js)** | [#3048](https://github.com/codex-team/editor.js/pull/3048) — made inline-toolbar shortcuts independent across multiple editor instances; [#3040](https://github.com/codex-team/editor.js/pull/3040) — hid the empty “Convert to” action when no conversion target exists. |
+| **[Editor.js](https://github.com/codex-team/editor.js)** | [#3049](https://github.com/codex-team/editor.js/pull/3049) — kept inline formatting when converting to a Tool with per-field sanitize rules; [#3048](https://github.com/codex-team/editor.js/pull/3048) — made inline-toolbar shortcuts independent across multiple editor instances; [#3040](https://github.com/codex-team/editor.js/pull/3040) — hid the empty “Convert to” action when no conversion target exists. |
 | **[T3 Code](https://github.com/pingdotgg/t3code)** | [#23775](https://github.com/pingdotgg/t3code/pull/23775) — stopped redundant keybinding notifications when revalidation found no content change, including a Windows file-watcher regression test. |
 | **[WordPress Openverse](https://github.com/WordPress/openverse)** | [#5862](https://github.com/WordPress/openverse/pull/5862) — served Redoc and Swagger UI assets locally instead of relying on a moving CDN `@latest` bundle. |
 
 ### Current review work
 
-Open contributions span OneBusAway, Better Auth, Kmesh, Jaeger, Radix UI, AsyncAPI, and other projects. [Browse open pull requests](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aplaylikeboy) · [Browse merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaylikeboy) · [Bug journal](https://playlikeboy.github.io/bugs)
+Open contributions span OneBusAway, Stratus, Better Auth, Lexical, Kmesh, Jaeger, Radix UI, AsyncAPI, and other projects. [Browse open pull requests](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aplaylikeboy) · [Browse merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaylikeboy) · [Bug journal](https://playlikeboy.github.io/bugs)
 
 ## Writing
 
