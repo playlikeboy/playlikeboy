@@ -1,62 +1,52 @@
-<a href="https://playlikeboy.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/playlikeboy/playlikeboy/main/assets/readme/hero-dark.svg"><img src="https://raw.githubusercontent.com/playlikeboy/playlikeboy/main/assets/readme/hero.svg" alt="From Shaswat Raj to you, hiring for SDE, AI, Full-Stack, Founding, Forward-Deployed and DevOps roles. Fixes merged in OneBusAway, Stratus, Openverse, Preact, Editor.js and T3 Code; active reviews across OneBusAway, Better Auth, Kmesh and Jaeger." width="100%"></picture></a>
-
 # Shaswat Raj
 
-Software engineer and founder. B.Tech CSE at BIT Mesra (graduating May 2028), Tech Lead for Bitotsav '26, and Joint Secretary of [ACM BIT Mesra](https://acm.bitmesra.ac.in/) for 2026–27. I build and run my own products alone, from schema to support inbox, and I fix bugs in open-source projects I don't maintain.
+B.Tech CSE student at BIT Mesra (graduating 2028). I find bugs in open-source projects I don't maintain, write the failing test, and fix them.
 
-**Looking for:** internships and new-grad roles, in India or remote, at startups or large tech companies. Evidence by role, each with a tailored résumé: [SDE](https://playlikeboy.github.io/roles/sde) · [AI Engineer](https://playlikeboy.github.io/roles/ai) · [Full-Stack / Product](https://playlikeboy.github.io/roles/fullstack) · [Founding Engineer](https://playlikeboy.github.io/roles/founding) · [Forward Deployed](https://playlikeboy.github.io/roles/fde) · [DevOps / Platform](https://playlikeboy.github.io/roles/devops)
-**Portfolio:** [playlikeboy.github.io](https://playlikeboy.github.io) · **Resume:** [PDF](https://playlikeboy.github.io/resume.pdf) · [my story](https://playlikeboy.github.io/story) · **Email:** [sh20raj@gmail.com](mailto:sh20raj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sh20raj/) · [Peerlist](https://peerlist.io/sh20raj)
+**68 pull requests merged in other people's projects in the last 12 months, 26 of them across six [OneBusAway](https://github.com/OneBusAway) repos.**
+Focus for 2027: **OneBusAway / Open Transit Software Foundation**, **Kiwix / openZIM**, and **CNCF** (Jaeger, Kmesh, ORAS).
 
-## Products I founded and systems I led
+- **OneBusAway maglev** [#2237](https://github.com/OneBusAway/maglev/pull/2237): memoized GTFS block and trip lookups; the tested arrivals query count dropped from 426 to 176.
+- **OneBusAway watchdog** [#423](https://github.com/OneBusAway/watchdog/pull/423): fixed daylight-saving gaps in trip classification.
+- **Jaeger** [#10024](https://github.com/jaegertracing/jaeger/pull/10024) *(approved)*: reject out-of-range sampling parameters in file strategies instead of serving them to SDKs.
+- **Svelte** [#19558](https://github.com/sveltejs/svelte/pull/19558) *(in review)*: outro transitions read their parameters from the state before removal, fixing a `TypeError` ([#16713](https://github.com/sveltejs/svelte/issues/16713)).
+- **Editor.js** [#3049](https://github.com/codex-team/editor.js/pull/3049): kept inline formatting when converting between Tools (3 merged).
 
-| Project | What I did | Evidence |
-|---|---|---|
-| **[Bitotsav '26](https://playlikeboy.github.io/projects/bitotsav-2026)** | Tech lead for BIT Mesra's festival, ~5,000 participants. Built registration, team and points workflows, the admin panel, and signed-QR entry that keeps working in no-network zones (Redis in front of PostgreSQL). Ran it live. | [Write-up](https://www.linkedin.com/posts/sh20raj_bitotsav-2026-what-a-journey-what-a-responsibility-activity-7442608760193216512-Y_nn) |
-| **[SopKit](https://sopkit.github.io)** | 605+ browser tools that process files client-side, with no uploads and no server compute. Built and run solo. 4.3M+ requests and 213K+ visits in 30 days. | [Analytics post](https://www.linkedin.com/posts/sh20raj_indiedev-seo-growthhacking-activity-7392263918737498112-Adp_) · [repo](https://github.com/SopKit/sopkit.github.io) |
-| **[CampusLoop](https://campusloop.space)** | Founder. Student-only network gated by college email (accepts the domains of 1,350+ Indian colleges): feeds, marketplace, polls, time capsules. Next.js, PostgreSQL, Cloudflare Workers, WebSockets. | [repo](https://github.com/playlikeboy/campusloop) |
-| **[IndexFast](https://indexfast.co)** | Founder, sole engineer. Agent-native search indexing: an MCP server, REST API and npm CLI over one core; a Workers cron submits URLs to IndexNow, Bing and Search Console. | [case study](https://playlikeboy.github.io/projects/indexfast) · [repo](https://github.com/playlikeboy/indexfast) |
-| **[RUXs](https://ruxs.in)** | Founder, sole engineer. Daily tiffin and water-can subscriptions that replace a vendor's WhatsApp chats and paper ledger: household app, merchant panel, admin console. | [case study](https://playlikeboy.github.io/projects/ruxs) · [repo](https://github.com/playlikeboy/ruxs) |
-| **[ScriptlyStore](https://scriptly.store)** | Founder, sole engineer. Code marketplace: Razorpay checkout priced on the server, downloads only after a verified purchase, AES-256-GCM payment links. | [case study](https://playlikeboy.github.io/projects/scriptly) · [repo](https://github.com/playlikeboy/scriptly.store) |
-| **[Daksha (formerly Debo)](https://debo.life)** | Founder, sole engineer. Personal AI memory: ingests notes, links and audio and answers from them in chat. | [case study](https://playlikeboy.github.io/projects/debo) · [repo](https://github.com/playlikeboy/debo.life) |
+[Portfolio](https://playlikeboy.github.io) · [Resume](https://playlikeboy.github.io/resume.pdf) · [Bug journal](https://playlikeboy.github.io/bugs) · [sh20raj@gmail.com](mailto:sh20raj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sh20raj/)
 
-## Open-source contributions
+---
 
-I contribute production fixes, performance improvements, API correctness work, and regression tests to projects I do not maintain.
+## OneBusAway (26 merged)
 
-| Measure | Public GitHub snapshot · 30 Nov 2026 |
-|---|---:|
-| Merged PRs across all public repositories (`author:playlikeboy is:pr is:merged`) | **97** |
-| Merged PRs in the upstream contribution tracker | **52** |
+- **go-gtfs (7):** [#74](https://github.com/OneBusAway/go-gtfs/pull/74) link vehicle positions without a descriptor to their trip · [#76](https://github.com/OneBusAway/go-gtfs/pull/76) interpolate timepoints that share a time · [#75](https://github.com/OneBusAway/go-gtfs/pull/75) default empty route colors · [#79](https://github.com/OneBusAway/go-gtfs/pull/79), [#80](https://github.com/OneBusAway/go-gtfs/pull/80), [#85](https://github.com/OneBusAway/go-gtfs/pull/85) trim spaces in GTFS cells · [#87](https://github.com/OneBusAway/go-gtfs/pull/87) deterministic vehicle order
+- **sidecar (6):** [#115](https://github.com/OneBusAway/sidecar/pull/115) headsign fallback · [#93](https://github.com/OneBusAway/sidecar/pull/93) alert translation validation · [#161](https://github.com/OneBusAway/sidecar/pull/161) reject survey IDs float64 can't represent · [#160](https://github.com/OneBusAway/sidecar/pull/160), [#92](https://github.com/OneBusAway/sidecar/pull/92), [#87](https://github.com/OneBusAway/sidecar/pull/87)
+- **watchdog (5):** [#423](https://github.com/OneBusAway/watchdog/pull/423) DST edge cases · [#530](https://github.com/OneBusAway/watchdog/pull/530) accept `H:MM:SS` stop times · [#478](https://github.com/OneBusAway/watchdog/pull/478), [#503](https://github.com/OneBusAway/watchdog/pull/503) retire renamed metric series · [#502](https://github.com/OneBusAway/watchdog/pull/502) URL-escape the API key
+- **wayfinder (4):** [#746](https://github.com/OneBusAway/wayfinder/pull/746) intermediate stops for transit legs · [#730](https://github.com/OneBusAway/wayfinder/pull/730) search-failure feedback · [#747](https://github.com/OneBusAway/wayfinder/pull/747) sanitize alert links · [#728](https://github.com/OneBusAway/wayfinder/pull/728) subway and cable-car icons
+- **vehicle-positions (3):** [#837](https://github.com/OneBusAway/vehicle-positions/pull/837) keep the newer report on out-of-order writes · [#839](https://github.com/OneBusAway/vehicle-positions/pull/839) bearing where a shape repeats an end point · [#884](https://github.com/OneBusAway/vehicle-positions/pull/884) hide Go struct names in JSON errors
+- **maglev (1):** [#2237](https://github.com/OneBusAway/maglev/pull/2237) memoized block lookups (426 → 176 queries)
 
-The overall total includes PRs in my own and affiliated project repositories. The upstream tracker is a narrower measure of work accepted by other projects. These activity counts are **not a claim of Claude for OSS eligibility**; Anthropic applies its own 12-month, repository-ownership, and contribution-quality criteria. See the [Claude for OSS terms](https://www.anthropic.com/claude-for-oss-terms).
+## In review
 
-### Selected merged contributions
+- **Kiwix / openZIM:** [mwoffliner #3015](https://github.com/openzim/mwoffliner/pull/3015) Kartographer map links on wikis with a localized `Special:` namespace · issue [python-scraperlib #422](https://github.com/openzim/python-scraperlib/issues/422)
+- **CNCF:** [Jaeger #10024](https://github.com/jaegertracing/jaeger/pull/10024) (approved) · [Kmesh #1977](https://github.com/kmesh-net/kmesh/pull/1977), [#1983](https://github.com/kmesh-net/kmesh/pull/1983), [#1987](https://github.com/kmesh-net/kmesh/pull/1987), [#1989](https://github.com/kmesh-net/kmesh/pull/1989) · issue [ORAS #2478](https://github.com/oras-project/oras/issues/2478)
+- **Frontend:** [Svelte #19558](https://github.com/sveltejs/svelte/pull/19558) · [Editor.js #3041](https://github.com/codex-team/editor.js/pull/3041) · [Lexical #9705](https://github.com/meta/lexical/pull/9705)
 
-| Project | Selected pull requests |
-|---|---|
-| **[OneBusAway](https://github.com/OneBusAway)** | [maglev #2237](https://github.com/OneBusAway/maglev/pull/2237) — memoized GTFS block/trip lookups, reducing the tested arrivals query count from 426 to 176; [watchdog #423](https://github.com/OneBusAway/watchdog/pull/423) — fixed DST edge cases in trip classification and clarified trip lookup states; [wayfinder #746](https://github.com/OneBusAway/wayfinder/pull/746) — displayed intermediate transit stops from OTP 2.x; [wayfinder #730](https://github.com/OneBusAway/wayfinder/pull/730) — added visible search-failure feedback and retry handling; [sidecar #87](https://github.com/OneBusAway/sidecar/pull/87) — fixed deployment configuration and Android push setup; [go-gtfs #74](https://github.com/OneBusAway/go-gtfs/pull/74), [#75](https://github.com/OneBusAway/go-gtfs/pull/75), [#76](https://github.com/OneBusAway/go-gtfs/pull/76) — linked descriptor-less vehicle positions to trips, defaulted empty route colors, interpolated between equal-time timepoints; [sidecar #92](https://github.com/OneBusAway/sidecar/pull/92), [#93](https://github.com/OneBusAway/sidecar/pull/93), [#115](https://github.com/OneBusAway/sidecar/pull/115) — Tampa Bay region 0 export, alert translation validation, headsign fallback; [watchdog #478](https://github.com/OneBusAway/watchdog/pull/478) — retired renamed metric series; [wayfinder #728](https://github.com/OneBusAway/wayfinder/pull/728) — subway and cable-car leg icons. |
-| **[Stratus](https://github.com/stratus-emulator/stratus)** | [#32](https://github.com/stratus-emulator/stratus/pull/32) — implemented DynamoDB `ConsumedCapacity` reporting across reads, writes, batches and transactions; [#34](https://github.com/stratus-emulator/stratus/pull/34) — implemented S3 bucket tagging with AWS SDK end-to-end tests; [#23](https://github.com/stratus-emulator/stratus/pull/23) — rejected DynamoDB reserved words in expressions. |
-| **[Preact](https://github.com/preactjs/preact)** | [#5387](https://github.com/preactjs/preact/pull/5387) — added missing typed capture variants for toggle, dialog and command events. |
-| **[Editor.js](https://github.com/codex-team/editor.js)** | [#3049](https://github.com/codex-team/editor.js/pull/3049) — kept inline formatting when converting to a Tool with per-field sanitize rules; [#3048](https://github.com/codex-team/editor.js/pull/3048) — made inline-toolbar shortcuts independent across multiple editor instances; [#3040](https://github.com/codex-team/editor.js/pull/3040) — hid the empty “Convert to” action when no conversion target exists. |
-| **[T3 Code](https://github.com/pingdotgg/t3code)** | [#23775](https://github.com/pingdotgg/t3code/pull/23775) — stopped redundant keybinding notifications when revalidation found no content change, including a Windows file-watcher regression test. |
-| **[WordPress Openverse](https://github.com/WordPress/openverse)** | [#5862](https://github.com/WordPress/openverse/pull/5862) — served Redoc and Swagger UI assets locally instead of relying on a moving CDN `@latest` bundle. |
+## Also merged
 
-### Current review work
+[Preact #5387](https://github.com/preactjs/preact/pull/5387) typed capture variants for toggle, dialog and command events · [Openverse #5862](https://github.com/WordPress/openverse/pull/5862) self-hosted Redoc and Swagger UI assets · [T3 Code #23775](https://github.com/pingdotgg/t3code/pull/23775) no redundant keybinding notifications · [Editor.js #3048](https://github.com/codex-team/editor.js/pull/3048), [#3040](https://github.com/codex-team/editor.js/pull/3040) · [Stratus #32](https://github.com/stratus-emulator/stratus/pull/32), [#34](https://github.com/stratus-emulator/stratus/pull/34) DynamoDB capacity reporting and S3 bucket tagging
 
-Open contributions span OneBusAway, Stratus, Better Auth, Lexical, Kmesh, Jaeger, Radix UI, AsyncAPI, and other projects. [Browse open pull requests](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aplaylikeboy) · [Browse merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaylikeboy) · [Bug journal](https://playlikeboy.github.io/bugs)
+[All merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaylikeboy) · [All open PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aplaylikeboy)
+
+## Outside open source
+
+- **Tech Lead, Bitotsav '26:** registration, points and signed-QR entry that works offline, for ~5,000 participants; ran it live. Joint Secretary, [ACM BIT Mesra](https://acm.bitmesra.ac.in/) 2026–27.
+- **[SopKit](https://sopkit.github.io):** 605+ browser tools that process files client-side; built and run solo.
+- Founded [CampusLoop](https://campusloop.space), [IndexFast](https://indexfast.co), [RUXs](https://ruxs.in) and [ScriptlyStore](https://scriptly.store): [case studies](https://playlikeboy.github.io).
 
 ## Writing
 
-- [Ctrl+C in gemini-cli didn't cancel chat compression](https://playlikeboy.github.io/blog/cancelling-a-turn-in-gemini-cli)
 - [A nil pointer in Kmesh's CNI plugin, and the fallback that never ran](https://playlikeboy.github.io/blog/kmesh-cni-nil-crash)
-- [Designing IndexFast's MCP server for agents, not people](https://playlikeboy.github.io/blog/an-mcp-server-agents-can-use)
+- [Ctrl+C in gemini-cli didn't cancel chat compression](https://playlikeboy.github.io/blog/cancelling-a-turn-in-gemini-cli)
 
-## Stack
+Go · TypeScript · Svelte / React · Python · PostgreSQL · Linux · Open to internships and new-grad roles: [roles](https://playlikeboy.github.io/roles/sde)
 
-**Languages:** TypeScript, JavaScript, Go, Rust (contributions), Python, C++, SQL, Bash
-**Frontend:** React, Next.js, Tailwind CSS, WebAssembly
-**Backend & data:** Node.js, Hono, Express, FastAPI, PostgreSQL, Redis, Drizzle, WebSockets
-**Infra:** Docker, GitHub Actions, GitLab CI, Cloudflare Workers, Linux
-**AI:** OpenAI / Claude / Gemini APIs, RAG, vector search, Model Context Protocol
-
-Elsewhere: [Dev.to](https://dev.to/sh20raj) (45k+ Followers) · [YouTube (StackShade)](https://www.youtube.com/@StackShade) · [Codolio](https://codolio.com/profile/sh20raj)
+<sub>Counts from GitHub search, 4 Dec 2026; own and affiliated orgs excluded.</sub>
