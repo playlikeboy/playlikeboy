@@ -28,8 +28,9 @@ Focus for 2027: **OneBusAway / Open Transit Software Foundation**, **Kiwix / ope
 
 ## In review
 
-- **Kiwix / openZIM:** [mwoffliner #3015](https://github.com/openzim/mwoffliner/pull/3015) Kartographer map links on wikis with a localized `Special:` namespace · [python-scraperlib #425](https://github.com/openzim/python-scraperlib/pull/425) reject empty stream values in binary Metadata
-- **CNCF:** [Jaeger #10024](https://github.com/jaegertracing/jaeger/pull/10024) *(approved)* · [ORAS #2484](https://github.com/oras-project/oras/pull/2484) per-repo OCI referrers backup/restore · [Kmesh #1977](https://github.com/kmesh-net/kmesh/pull/1977), [#1983](https://github.com/kmesh-net/kmesh/pull/1983), [#1987](https://github.com/kmesh-net/kmesh/pull/1987), [#1989](https://github.com/kmesh-net/kmesh/pull/1989)
+- **OneBusAway:** [go-gtfs #94](https://github.com/OneBusAway/go-gtfs/pull/94) treat whitespace-only flex window and time cells as empty · [wayfinder #748](https://github.com/OneBusAway/wayfinder/pull/748), [#749](https://github.com/OneBusAway/wayfinder/pull/749), [#751](https://github.com/OneBusAway/wayfinder/pull/751)
+- **Kiwix / openZIM:** [mwoffliner #3015](https://github.com/openzim/mwoffliner/pull/3015) Kartographer map links on wikis with a localized `Special:` namespace · [python-scraperlib #425](https://github.com/openzim/python-scraperlib/pull/425) reject empty stream values in binary Metadata · [warc2zim #520](https://github.com/openzim/warc2zim/pull/520) accept lowercase `x`/`y`/`z` in charset detection · [ifixit #171](https://github.com/openzim/ifixit/pull/171) normalize `userid` string keys · [youtube #493](https://github.com/openzim/youtube/pull/493) filter date ranges on `videoPublishedAt`
+- **CNCF:** [Jaeger #10024](https://github.com/jaegertracing/jaeger/pull/10024) *(approved)* · [ORAS #2484](https://github.com/oras-project/oras/pull/2484) per-repo OCI referrers backup/restore · [oras-go #1861](https://github.com/oras-project/oras-go/pull/1861) apply mirror `location` to matched prefix · [Kmesh #1977](https://github.com/kmesh-net/kmesh/pull/1977), [#1983](https://github.com/kmesh-net/kmesh/pull/1983), [#1987](https://github.com/kmesh-net/kmesh/pull/1987), [#1989](https://github.com/kmesh-net/kmesh/pull/1989)
 - **Frontend & AI:** [Svelte #19558](https://github.com/sveltejs/svelte/pull/19558) · [Editor.js #3041](https://github.com/codex-team/editor.js/pull/3041), [#3072](https://github.com/codex-team/editor.js/pull/3072) · [Lexical #9447](https://github.com/meta/lexical/pull/9447), [#9458](https://github.com/meta/lexical/pull/9458), [#9705](https://github.com/meta/lexical/pull/9705) · [Better Auth #12992](https://github.com/better-auth/better-auth/pull/12992), [#12993](https://github.com/better-auth/better-auth/pull/12993) · [TraceRoot #3013](https://github.com/traceroot-ai/traceroot/pull/3013)
 
 ## Also merged
@@ -69,4 +70,4 @@ Focus for 2027: **OneBusAway / Open Transit Software Foundation**, **Kiwix / ope
 
 Go · TypeScript · Svelte / React · Python · PostgreSQL · Three.js · Linux · Open to internships and new-grad roles: [roles](https://playlikeboy.github.io/roles/sde)
 
-<sub>Counts from GitHub search, 6 Dec 2026; own and affiliated orgs excluded.</sub>
+<sub>Counts from GitHub search, 7 Dec 2026; own and affiliated orgs excluded.</sub>
