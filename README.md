@@ -1,12 +1,8 @@
 <div align="center">
-
-# Shaswat Raj
-
-**Software Engineer · Open-source Contributor · Indie Builder**
-
-I turn production bugs into fixes, and ideas into software people can use.
-
-B.Tech CSE @ Birla Institute of Technology, Mesra · Class of 2028
+  <h1>Shaswat Raj</h1>
+  <p><strong>Software Engineer · Open-source Contributor · Indie Builder</strong></p>
+  <p>I turn production bugs into fixes, and ideas into software people can use.</p>
+  <p>B.Tech CSE @ Birla Institute of Technology, Mesra · Class of 2028</p>
 
 <p>
   <a href="https://playlikeboy.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
