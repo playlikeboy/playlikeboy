@@ -157,7 +157,7 @@ Technical notes from debugging and building real systems:
 - [The mirror was fine. We asked it for the wrong path.](https://playlikeboy.github.io/blog/registry-mirrors-asked-for-the-wrong-path)
 - [Convert to: and your bold text is gone](https://playlikeboy.github.io/blog/converting-a-block-lost-its-bold)
 - [a-w: the three letters missing from a charset pattern](https://playlikeboy.github.io/blog/one-letter-range-in-a-charset-regex)
-- [The road on this site is one division and some SVG](https://playlikeboy.github.io/blog/a-road-in-svg)
+- [My road looked like 3D until I drew a person on it](https://playlikeboy.github.io/blog/a-road-in-svg)
 - [Cutting 426 database round-trips per transit stop down to 176 in OneBusAway Maglev](https://playlikeboy.github.io/blog/block-lookup-memoization-in-maglev)
 - [Stopping unbounded DNS refresh amplification in Kmesh with client-go workqueues](https://playlikeboy.github.io/blog/deduplicating-dns-workqueues-in-kmesh)
 - [Isolating OCI referrers across repositories sharing identical digests in ORAS](https://playlikeboy.github.io/blog/isolating-oci-referrers-in-oras-backup)
