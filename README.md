@@ -1,82 +1,77 @@
 <div align="center">
-  <h1>Shaswat Raj</h1>
-  <p><strong>Software Engineer · Open-source Contributor · Indie Builder</strong></p>
-  <p>I turn production bugs into fixes, and ideas into software people can use.</p>
-  <p>B.Tech CSE @ Birla Institute of Technology, Mesra · Class of 2028</p>
+
+<a href="https://playlikeboy.github.io"><img src="assets/readme/road.png" width="100%" alt="Shaswat Raj, in lit yellow letters beside a wet road at night, with a rider on a red motorcycle. I build and run my own products, and fix bugs in software I don't maintain." /></a>
 
 <p>
-  <a href="https://playlikeboy.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://playlikeboy.github.io/resume.pdf"><img src="https://img.shields.io/badge/Resume-374151?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
-  <a href="https://www.linkedin.com/in/sh20raj/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sh20raj@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://playlikeboy.github.io"><strong>Portfolio</strong></a> ·
+  <a href="https://playlikeboy.github.io/resume.pdf"><strong>Résumé</strong></a> ·
+  <a href="https://playlikeboy.github.io/proof"><strong>Check my claims</strong></a> ·
+  <a href="https://www.linkedin.com/in/sh20raj/"><strong>LinkedIn</strong></a> ·
+  <a href="mailto:sh20raj@gmail.com"><strong>Email</strong></a>
 </p>
 
+<p>B.Tech CSE at BIT Mesra, graduating in 2028. Open to internships and new-grad roles.</p>
+
 </div>
-
----
-
-## At a glance
 
 <table>
   <tr>
     <td align="center" width="33%">
       <h2>153</h2>
-      <strong>upstream PRs merged</strong><br />
-      <sub>Across other people's projects · last 12 months</sub>
+      <strong>pull requests merged</strong><br />
+      <sub>in other people's projects, last 12 months</sub>
     </td>
     <td align="center" width="33%">
       <h2>67</h2>
-      <strong>OneBusAway PRs merged</strong><br />
-      <sub>Across six repositories</sub>
+      <strong>of them in OneBusAway</strong><br />
+      <sub>public transit software, six repositories</sub>
     </td>
     <td align="center" width="33%">
-      <h2>2027</h2>
-      <strong>Open-source focus</strong><br />
-      <sub>Transit · Kiwix · CNCF</sub>
+      <h2>8</h2>
+      <strong>products I founded and run</strong><br />
+      <sub>as the only engineer on each</sub>
     </td>
   </tr>
 </table>
 
-I enjoy the engineering work that happens after the happy path: reproducing hard bugs, writing regression tests, understanding systems I didn't build, and shipping fixes that hold up in production. I also build edge-first products from idea to deployment.
-
 ## Open-source work
 
-A few contributions that show the kind of problems I like solving:
+Six bugs, in plain words:
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/OneBusAway/maglev/pull/2237">OneBusAway · Maglev #2237</a></strong><br />
-      Memoized block lookups and shared service-ID slice keys across sibling trips. The tested arrivals query count fell from <strong>426 to 176</strong>.
-      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/block-lookup-memoization-in-maglev">Block lookup memoization</a></sub>
+      One arrivals request ran <strong>426</strong> SQL queries because it looked up the same schedules again for every related trip. Now it remembers them, and runs <strong>176</strong>.
+      <br /><sub>The story: <a href="https://playlikeboy.github.io/blog/block-lookup-memoization-in-maglev">Block lookup memoization</a></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/OneBusAway/watchdog/pull/423">OneBusAway · Watchdog #423</a></strong><br />
-      Fixed daylight-saving-time gaps in trip classification.
-      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/service-days-and-daylight-saving">The bus day that starts at 11 pm</a></sub>
+      On nights when the clocks change, trips were matched to the wrong day.
+      <br /><sub>The story: <a href="https://playlikeboy.github.io/blog/service-days-and-daylight-saving">The bus day that starts at 11 pm</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/oras-project/oras-go/pull/1861">ORAS · oras-go #1861</a></strong> <sub>Merged</sub><br />
-      Applied <code>registries.conf</code> mirror locations to the prefix that matched, so mirrored pulls stop hitting 404s and falling back.
-      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/registry-mirrors-asked-for-the-wrong-path">Registry mirrors asked for the wrong path</a></sub>
+      Registry mirrors were asked for the wrong path, so every pull got a 404 and fell back to the primary.
+      <br /><sub>The story: <a href="https://playlikeboy.github.io/blog/registry-mirrors-asked-for-the-wrong-path">Registry mirrors asked for the wrong path</a></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/kmesh-net/kmesh/pull/1987">Kmesh #1987</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1989">#1989</a></strong> <sub>In review</sub><br />
-      Deduplicated DNS refresh work by domain and fixed a nil-pointer panic in kmesh-cni.
-      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/deduplicating-dns-workqueues-in-kmesh">DNS workqueue deduplication</a></sub>
+      DNS refreshes piled up for the same domain, and a config it couldn't read crashed the network plugin.
+      <br /><sub>The story: <a href="https://playlikeboy.github.io/blog/deduplicating-dns-workqueues-in-kmesh">DNS workqueue deduplication</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/codex-team/editor.js/pull/3049">Editor.js #3049</a></strong> <sub>Merged</sub><br />
-      Kept bold, italics and links when a block is converted to another type; the new block's field rules had been read as a list of allowed tags.
-      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/converting-a-block-lost-its-bold">Converting a block lost its bold</a></sub>
+      Converting a block to another type removed its bold, italics and links.
+      <br /><sub>The story: <a href="https://playlikeboy.github.io/blog/converting-a-block-lost-its-bold">Converting a block lost its bold</a></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/sveltejs/svelte/pull/19558">Svelte #19558</a></strong> <sub>In review</sub><br />
-      Fixed outro transitions reading parameters from state before removal, preventing a TypeError.
+      A closing animation could read state that was already gone, and throw an error.
     </td>
   </tr>
 </table>
@@ -108,49 +103,74 @@ A few contributions that show the kind of problems I like solving:
 
 [Full list on my site](https://playlikeboy.github.io/open-source) · [All merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaylikeboy) · [All open PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aplaylikeboy)
 
-## Things I'm building
+## Products
+
+I founded each of these and I'm the only engineer on it, so the billing, the outages and the support inbox are mine too.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://campusloop.space/">CampusLoop</a></h3>
-      A social app for college students, with campus feeds, events, courses and PYQs, batch chat, and streaks. Anyone can join; a college email or GitHub Student Pack earns a verified tick. The directory lists <strong>35,352 colleges in 199 countries</strong>.
-      <br /><sub>Next.js 16 · Neon · Drizzle · Upstash · Cloudflare Workers · Expo</sub>
+      <a href="https://campusloop.space"><img src="https://playlikeboy.github.io/shots/campusloop-720.webp" alt="CampusLoop's home screen" /></a>
+      <h3><a href="https://campusloop.space">CampusLoop</a></h3>
+      The social app for college students, with a tick for the real ones. Its directory lists <strong>35,352 colleges in 199 countries</strong>.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/campusloop">Case study</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://ruxs.in/">RUXs</a></h3>
-      An operating layer for neighbourhood services: tiffins, returnable water cans, milk, and local providers. Includes household, merchant, and admin workflows.
-      <br /><sub>Postgres · Cloudflare Workers · Hyperdrive · Capacitor</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://sketchflow.space/">SketchFlow</a></h3>
-      A local-first Excalidraw canvas and BlockNote editor that saves atomically to a Git repository you own.
-      <br /><sub>Next.js 16 · IndexedDB · Neon · Git Data Trees API</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://daksha.life/">Daksha</a></h3>
-      A personal assistant for journaling by text, voice, or video, then asking questions grounded in your entries with explicit sources.
-      <br /><sub>React Native · LiveKit · Hono · Playwright · Neon</sub>
+      <a href="https://ruxs.in"><img src="https://playlikeboy.github.io/shots/ruxs-720.webp" alt="RUXs's home screen" /></a>
+      <h3><a href="https://ruxs.in">RUXs</a></h3>
+      One app for your neighbourhood: kids' classes, a store, and daily tiffin, water and milk on one monthly bill.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/ruxs">Case study</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://raj.campusloop.space/">RAJ — Calcutta 1940</a></h3>
-      A third-person open-world story set across 15 historical Calcutta districts, with 36 missions in seven chapters.
-      <br /><sub>JavaScript · Three.js r187 · Cloudflare Workers</sub>
+      <a href="https://sopkit.space"><img src="https://playlikeboy.github.io/shots/sopkit-720.webp" alt="SopKit's home screen" /></a>
+      <h3><a href="https://sopkit.space">SopKit</a></h3>
+      1,014 free tools for PDFs, images, text and code. It answered <strong>4.3 million requests</strong> in one 30-day window.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/sopkit">Case study</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>Earlier builds</h3>
-      <a href="https://sopkit.github.io">SopKit</a> · <a href="https://indexfast.co">IndexFast</a> · <a href="https://scriptly.store">ScriptlyStore</a> · <a href="https://playlikeboy.github.io/tomato-player/">Tomato Player</a> · <a href="https://playlikeboy.github.io/projects">More projects & case studies</a>
+      <a href="https://raj.campusloop.space"><img src="https://playlikeboy.github.io/shots/raj-960.webp" alt="RAJ: Calcutta 1940's home screen" /></a>
+      <h3><a href="https://raj.campusloop.space">RAJ: Calcutta 1940</a></h3>
+      An open-world crime story that runs in a browser tab, written from scratch in Three.js.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/raj">Case study</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://indexfast.co"><img src="https://playlikeboy.github.io/shots/indexfast-720.webp" alt="IndexFast's home screen" /></a>
+      <h3><a href="https://indexfast.co">IndexFast</a></h3>
+      You ship pages. It gets them found.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/indexfast">Case study</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://daksha.life"><img src="https://playlikeboy.github.io/shots/daksha-720.webp" alt="Daksha's home screen" /></a>
+      <h3><a href="https://daksha.life">Daksha</a></h3>
+      An assistant that remembers your life, and shows which entry each answer came from.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/daksha">Case study</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sketchflow.space"><img src="https://playlikeboy.github.io/shots/sketchflow-720.webp" alt="SketchFlow's home screen" /></a>
+      <h3><a href="https://sketchflow.space">SketchFlow</a></h3>
+      Diagrams and notes saved to your own GitHub repo, one commit per save.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/sketchflow">Case study</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://scriptly.store"><img src="https://playlikeboy.github.io/shots/scriptly-720.webp" alt="ScriptlyStore's home screen" /></a>
+      <h3><a href="https://scriptly.store">ScriptlyStore</a></h3>
+      A marketplace for code. A file opens only for the person who paid.
+      <br /><sub><a href="https://playlikeboy.github.io/projects/scriptly">Case study</a></sub>
     </td>
   </tr>
 </table>
 
+Also open source: [Tomato Player](https://playlikeboy.github.io/tomato-player/), a video player in 25 npm packages. [All projects](https://playlikeboy.github.io/projects)
+
 ## Writing
 
-Technical notes from debugging and building real systems:
+Bugs I fixed, and what I learned running my own products:
 
 - [The bus day that starts at 11 pm](https://playlikeboy.github.io/blog/service-days-and-daylight-saving)
 - [Zero is a time: bus stops that arrived at midnight](https://playlikeboy.github.io/blog/zero-is-a-time)
@@ -171,8 +191,8 @@ Technical notes from debugging and building real systems:
 
 ## Beyond the code
 
-- **Tech Lead, Bitotsav '26:** helped build the tech platform for a festival with around 5,000 participants.
-- **Joint Secretary, ACM BIT Mesra (2026–27).**
+- **Tech Lead, Bitotsav '26:** led and built the platform for a festival of about 5,000 participants, and ran it live. Passes could be checked at the gate without a network.
+- **Joint Secretary, ACM BIT Mesra (2026–27):** built the student chapter's developer platform.
 - **Focus for 2027:** OneBusAway / Open Transit Software Foundation, Kiwix / openZIM, and CNCF projects including Kmesh and ORAS.
 
 ## Stack
@@ -190,9 +210,9 @@ Technical notes from debugging and building real systems:
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-## Let's connect
+## Write to me
 
-Interested in open-source engineering, product infrastructure, and building useful software. Open to software engineering internships and new-grad roles.
+Open to software, full-stack, AI, forward-deployed and platform engineering internships and new-grad roles.
 
 <p>
   <a href="https://playlikeboy.github.io">Portfolio</a> ·
