@@ -20,12 +20,12 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <h2>73</h2>
+      <h2>153</h2>
       <strong>upstream PRs merged</strong><br />
       <sub>Across other people's projects · last 12 months</sub>
     </td>
     <td align="center" width="33%">
-      <h2>30</h2>
+      <h2>67</h2>
       <strong>OneBusAway PRs merged</strong><br />
       <sub>Across six repositories</sub>
     </td>
@@ -57,8 +57,8 @@ A few contributions that show the kind of problems I like solving:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/jaegertracing/jaeger/pull/10024">Jaeger #10024</a></strong> <sub>Approved</sub><br />
-      Reject out-of-range sampling parameters and null entries at startup and hot reload, instead of passing invalid configuration to SDKs.
+      <strong><a href="https://github.com/oras-project/oras-go/pull/1861">ORAS · oras-go #1861</a></strong> <sub>Merged</sub><br />
+      Applied <code>registries.conf</code> mirror locations to the prefix that matched, so mirrored pulls stop hitting 404s and falling back.
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/kmesh-net/kmesh/pull/1987">Kmesh #1987</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1989">#1989</a></strong> <sub>In review</sub><br />
@@ -68,9 +68,8 @@ A few contributions that show the kind of problems I like solving:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/oras-project/oras/pull/2484">ORAS #2484</a></strong> <sub>In review</sub><br />
-      Isolated per-repository OCI referrers during multi-repository backup and restore.
-      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/isolating-oci-referrers-in-oras-backup">OCI referrer isolation</a></sub>
+      <strong><a href="https://github.com/codex-team/editor.js/pull/3049">Editor.js #3049</a></strong> <sub>Merged</sub><br />
+      Kept bold, italics and links when a block is converted to another type; the new block's field rules had been read as a list of allowed tags.
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/sveltejs/svelte/pull/19558">Svelte #19558</a></strong> <sub>In review</sub><br />
@@ -80,13 +79,13 @@ A few contributions that show the kind of problems I like solving:
 </table>
 
 <details>
-  <summary><strong>OneBusAway: all 30 merged PRs across six repositories</strong></summary>
+  <summary><strong>OneBusAway: all 67 merged PRs across six repositories</strong></summary>
 
-  - **go-gtfs (8):** <a href="https://github.com/OneBusAway/go-gtfs/pull/74">#74</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/76">#76</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/75">#75</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/79">#79</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/80">#80</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/85">#85</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/87">#87</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/92">#92</a>
-  - **sidecar (7):** <a href="https://github.com/OneBusAway/sidecar/pull/115">#115</a> · <a href="https://github.com/OneBusAway/sidecar/pull/93">#93</a> · <a href="https://github.com/OneBusAway/sidecar/pull/161">#161</a> · <a href="https://github.com/OneBusAway/sidecar/pull/168">#168</a> · <a href="https://github.com/OneBusAway/sidecar/pull/160">#160</a> · <a href="https://github.com/OneBusAway/sidecar/pull/92">#92</a> · <a href="https://github.com/OneBusAway/sidecar/pull/87">#87</a>
-  - **watchdog (6):** <a href="https://github.com/OneBusAway/watchdog/pull/423">#423</a> · <a href="https://github.com/OneBusAway/watchdog/pull/530">#530</a> · <a href="https://github.com/OneBusAway/watchdog/pull/548">#548</a> · <a href="https://github.com/OneBusAway/watchdog/pull/478">#478</a> · <a href="https://github.com/OneBusAway/watchdog/pull/503">#503</a> · <a href="https://github.com/OneBusAway/watchdog/pull/502">#502</a>
-  - **wayfinder (4):** <a href="https://github.com/OneBusAway/wayfinder/pull/746">#746</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/730">#730</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/747">#747</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/728">#728</a>
-  - **vehicle-positions (4):** <a href="https://github.com/OneBusAway/vehicle-positions/pull/837">#837</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/839">#839</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/884">#884</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/928">#928</a>
+  - **go-gtfs (26):** <a href="https://github.com/OneBusAway/go-gtfs/pull/464">#464</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/462">#462</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/163">#163</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/141">#141</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/132">#132</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/120">#120</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/116">#116</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/107">#107</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/106">#106</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/105">#105</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/103">#103</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/102">#102</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/100">#100</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/99">#99</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/98">#98</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/96">#96</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/95">#95</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/94">#94</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/92">#92</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/87">#87</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/85">#85</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/80">#80</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/79">#79</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/76">#76</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/75">#75</a> · <a href="https://github.com/OneBusAway/go-gtfs/pull/74">#74</a>
+  - **sidecar (12):** <a href="https://github.com/OneBusAway/sidecar/pull/477">#477</a> · <a href="https://github.com/OneBusAway/sidecar/pull/246">#246</a> · <a href="https://github.com/OneBusAway/sidecar/pull/222">#222</a> · <a href="https://github.com/OneBusAway/sidecar/pull/221">#221</a> · <a href="https://github.com/OneBusAway/sidecar/pull/219">#219</a> · <a href="https://github.com/OneBusAway/sidecar/pull/168">#168</a> · <a href="https://github.com/OneBusAway/sidecar/pull/161">#161</a> · <a href="https://github.com/OneBusAway/sidecar/pull/160">#160</a> · <a href="https://github.com/OneBusAway/sidecar/pull/115">#115</a> · <a href="https://github.com/OneBusAway/sidecar/pull/93">#93</a> · <a href="https://github.com/OneBusAway/sidecar/pull/92">#92</a> · <a href="https://github.com/OneBusAway/sidecar/pull/87">#87</a>
+  - **vehicle-positions (11):** <a href="https://github.com/OneBusAway/vehicle-positions/pull/1578">#1578</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/1459">#1459</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/1324">#1324</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/1311">#1311</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/1278">#1278</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/1135">#1135</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/1130">#1130</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/928">#928</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/884">#884</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/839">#839</a> · <a href="https://github.com/OneBusAway/vehicle-positions/pull/837">#837</a>
+  - **wayfinder (10):** <a href="https://github.com/OneBusAway/wayfinder/pull/755">#755</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/754">#754</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/749">#749</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/753">#753</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/751">#751</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/750">#750</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/747">#747</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/746">#746</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/730">#730</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/728">#728</a>
+  - **watchdog (7):** <a href="https://github.com/OneBusAway/watchdog/pull/676">#676</a> · <a href="https://github.com/OneBusAway/watchdog/pull/548">#548</a> · <a href="https://github.com/OneBusAway/watchdog/pull/530">#530</a> · <a href="https://github.com/OneBusAway/watchdog/pull/503">#503</a> · <a href="https://github.com/OneBusAway/watchdog/pull/502">#502</a> · <a href="https://github.com/OneBusAway/watchdog/pull/478">#478</a> · <a href="https://github.com/OneBusAway/watchdog/pull/423">#423</a>
   - **maglev (1):** <a href="https://github.com/OneBusAway/maglev/pull/2237">#2237</a>
 
 </details>
@@ -94,17 +93,17 @@ A few contributions that show the kind of problems I like solving:
 <details>
   <summary><strong>More merged work and current reviews</strong></summary>
 
-  **Also merged:** <a href="https://github.com/preactjs/preact/pull/5387">Preact #5387</a> · <a href="https://github.com/preactjs/preact/pull/5331">#5331</a> · <a href="https://github.com/WordPress/openverse/pull/5862">Openverse #5862</a> · <a href="https://github.com/WordPress/openverse/pull/5850">#5850</a> · <a href="https://github.com/pingdotgg/t3code/pull/23775">T3 Code #23775</a> · <a href="https://github.com/codex-team/editor.js/pull/3048">Editor.js #3048</a> · <a href="https://github.com/codex-team/editor.js/pull/3040">#3040</a> · <a href="https://github.com/stratus-emulator/stratus/pull/32">Stratus #32</a> · <a href="https://github.com/stratus-emulator/stratus/pull/34">#34</a> · <a href="https://github.com/pacocartones/free-llm-api-hub/pull/1095">free-llm-api-hub #1095</a> · plus contributions to shoka-jp/obd2-mcp and codepacct/codepact-core.
+  **Also merged:** <a href="https://github.com/oras-project/oras-go/pull/1988">oras-go #1988</a> · <a href="https://github.com/oras-project/oras-go/pull/1987">#1987</a> · <a href="https://github.com/oras-project/oras-go/pull/1985">#1985</a> · <a href="https://github.com/oras-project/oras-go/pull/1978">#1978</a> · <a href="https://github.com/oras-project/oras-go/pull/1955">#1955</a> · <a href="https://github.com/oras-project/oras-go/pull/1939">#1939</a> · <a href="https://github.com/oras-project/oras-go/pull/1938">#1938</a> · <a href="https://github.com/oras-project/oras-go/pull/1871">#1871</a> · <a href="https://github.com/oras-project/oras-go/pull/1861">#1861</a> · <a href="https://github.com/codex-team/editor.js/pull/3072">editor.js #3072</a> · <a href="https://github.com/codex-team/editor.js/pull/3041">#3041</a> · <a href="https://github.com/codex-team/editor.js/pull/3049">#3049</a> · <a href="https://github.com/codex-team/editor.js/pull/3048">#3048</a> · <a href="https://github.com/codex-team/editor.js/pull/3040">#3040</a> · <a href="https://github.com/mofa-org/mofa/pull/1594">mofa #1594</a> · <a href="https://github.com/mofa-org/mofa/pull/1587">#1587</a> · <a href="https://github.com/mofa-org/mofa/pull/1577">#1577</a> · <a href="https://github.com/openzim/warc2zim/pull/527">warc2zim #527</a> · <a href="https://github.com/openzim/warc2zim/pull/520">#520</a> · <a href="https://github.com/WordPress/openverse/pull/5862">openverse #5862</a> · <a href="https://github.com/WordPress/openverse/pull/5850">#5850</a> · <a href="https://github.com/preactjs/preact/pull/5387">preact #5387</a> · <a href="https://github.com/preactjs/preact/pull/5331">#5331</a> · <a href="https://github.com/oras-project/oras/pull/2715">oras #2715</a> · <a href="https://github.com/radix-ui/primitives/pull/4252">primitives #4252</a> · <a href="https://github.com/openzim/ifixit/pull/171">ifixit #171</a> · <a href="https://github.com/openzim/youtube/pull/493">youtube #493</a> · <a href="https://github.com/pingdotgg/t3code/pull/23775">t3code #23775</a> · <a href="https://github.com/google-gemini/gemini-cli/commit/f11bd3d0797f1626929b9d095efcb5816c18900c">gemini-cli #20778</a>. The rest are on the <a href="https://playlikeboy.github.io/open-source">open-source page</a>.
 
   **In review:**
-  - **OneBusAway:** <a href="https://github.com/OneBusAway/go-gtfs/pull/94">go-gtfs #94</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/748">wayfinder #748</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/749">#749</a> · <a href="https://github.com/OneBusAway/wayfinder/pull/751">#751</a>
-  - **Kiwix / openZIM:** <a href="https://github.com/openzim/mwoffliner/pull/3015">mwoffliner #3015</a> · <a href="https://github.com/openzim/python-scraperlib/pull/425">python-scraperlib #425</a> · <a href="https://github.com/openzim/warc2zim/pull/520">warc2zim #520</a> · <a href="https://github.com/openzim/ifixit/pull/171">ifixit #171</a> · <a href="https://github.com/openzim/youtube/pull/493">youtube #493</a>
-  - **CNCF:** <a href="https://github.com/jaegertracing/jaeger/pull/10024">Jaeger #10024</a> · <a href="https://github.com/oras-project/oras/pull/2484">ORAS #2484</a> · <a href="https://github.com/oras-project/oras-go/pull/1861">oras-go #1861</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1977">Kmesh #1977</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1983">#1983</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1987">#1987</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1989">#1989</a>
-  - **Frontend / AI:** <a href="https://github.com/sveltejs/svelte/pull/19558">Svelte #19558</a> · <a href="https://github.com/codex-team/editor.js/pull/3041">Editor.js #3041</a> · <a href="https://github.com/codex-team/editor.js/pull/3072">#3072</a> · <a href="https://github.com/facebook/lexical/pull/9447">Lexical #9447</a> · <a href="https://github.com/facebook/lexical/pull/9458">#9458</a> · <a href="https://github.com/facebook/lexical/pull/9705">#9705</a> · <a href="https://github.com/better-auth/better-auth/pull/12992">Better Auth #12992</a> · <a href="https://github.com/better-auth/better-auth/pull/12993">#12993</a> · <a href="https://github.com/traceroot-ai/traceroot/pull/3013">TraceRoot #3013</a>
+  - **OneBusAway:** <a href="https://github.com/OneBusAway/sdk-config/pull/44">sdk-config #44</a> · <a href="https://github.com/OneBusAway/sdk-config/pull/43">#43</a> · <a href="https://github.com/OneBusAway/sdk-config/pull/36">#36</a> · <a href="https://github.com/OneBusAway/sdk-config/pull/35">#35</a> · <a href="https://github.com/OneBusAway/python-sdk/pull/361">python-sdk #361</a> · <a href="https://github.com/OneBusAway/waystation/pull/122">waystation #122</a>
+  - **Kiwix / openZIM:** <a href="https://github.com/openzim/sotoki/pull/460">sotoki #460</a> · <a href="https://github.com/openzim/mindtouch/pull/152">mindtouch #152</a> · <a href="https://github.com/openzim/zimit-frontend/pull/235">zimit-frontend #235</a> · <a href="https://github.com/openzim/youtube/pull/498">youtube #498</a> · <a href="https://github.com/openzim/ifixit/pull/190">ifixit #190</a> · <a href="https://github.com/openzim/zimit/pull/652">zimit #652</a> · <a href="https://github.com/openzim/warc2zim/pull/528">warc2zim #528</a> · <a href="https://github.com/openzim/python-scraperlib/pull/425">python-scraperlib #425</a> · <a href="https://github.com/openzim/mwoffliner/pull/3015">mwoffliner #3015</a>
+  - **CNCF:** <a href="https://github.com/kmesh-net/kmesh/pull/1989">kmesh #1989</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1987">#1987</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1983">#1983</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1977">#1977</a> · <a href="https://github.com/oras-project/oras/pull/2819">oras #2819</a> · <a href="https://github.com/oras-project/oras-go/pull/2023">oras-go #2023</a> · <a href="https://github.com/prometheus/alertmanager/pull/5823">alertmanager #5823</a> · <a href="https://github.com/prometheus/client_golang/pull/2266">client_golang #2266</a>
+  - **Frontend / AI:** <a href="https://github.com/meta/lexical/pull/9705">lexical #9705</a> · <a href="https://github.com/meta/lexical/pull/9458">#9458</a> · <a href="https://github.com/meta/lexical/pull/9447">#9447</a> · <a href="https://github.com/codex-team/editor.js/pull/3108">editor.js #3108</a> · <a href="https://github.com/sveltejs/svelte/pull/19558">svelte #19558</a> · <a href="https://github.com/traceroot-ai/traceroot/pull/3013">traceroot #3013</a> · <a href="https://github.com/micromark/micromark/pull/255">micromark #255</a>
 
 </details>
 
-[All merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaylikeboy) · [All open PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aplaylikeboy)
+[Full list on my site](https://playlikeboy.github.io/open-source) · [All merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaylikeboy) · [All open PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aplaylikeboy)
 
 ## Things I'm building
 
@@ -163,7 +162,7 @@ Technical notes from debugging and building real systems:
 
 - **Tech Lead, Bitotsav '26:** helped build the tech platform for a festival with around 5,000 participants.
 - **Joint Secretary, ACM BIT Mesra (2026–27).**
-- **Focus for 2027:** OneBusAway / Open Transit Software Foundation, Kiwix / openZIM, and CNCF projects including Jaeger, Kmesh, and ORAS.
+- **Focus for 2027:** OneBusAway / Open Transit Software Foundation, Kiwix / openZIM, and CNCF projects including Kmesh and ORAS.
 
 ## Stack
 
@@ -194,4 +193,4 @@ Interested in open-source engineering, product infrastructure, and building usef
 
 Support my open-source and indie work: <a href="https://razorpay.me/@iamsh">Razorpay</a> · <a href="https://paypal.me/sh20raj">PayPal</a>
 
-<sub>Contribution counts based on GitHub search, 7 December 2026. Own and affiliated organisations excluded.</sub>
+<sub>Contribution counts based on GitHub search, 29 December 2026. Own and affiliated organisations excluded.</sub>
