@@ -53,12 +53,14 @@ A few contributions that show the kind of problems I like solving:
     <td width="50%" valign="top">
       <strong><a href="https://github.com/OneBusAway/watchdog/pull/423">OneBusAway · Watchdog #423</a></strong><br />
       Fixed daylight-saving-time gaps in trip classification.
+      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/service-days-and-daylight-saving">The bus day that starts at 11 pm</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/oras-project/oras-go/pull/1861">ORAS · oras-go #1861</a></strong> <sub>Merged</sub><br />
       Applied <code>registries.conf</code> mirror locations to the prefix that matched, so mirrored pulls stop hitting 404s and falling back.
+      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/registry-mirrors-asked-for-the-wrong-path">Registry mirrors asked for the wrong path</a></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/kmesh-net/kmesh/pull/1987">Kmesh #1987</a> · <a href="https://github.com/kmesh-net/kmesh/pull/1989">#1989</a></strong> <sub>In review</sub><br />
@@ -70,6 +72,7 @@ A few contributions that show the kind of problems I like solving:
     <td width="50%" valign="top">
       <strong><a href="https://github.com/codex-team/editor.js/pull/3049">Editor.js #3049</a></strong> <sub>Merged</sub><br />
       Kept bold, italics and links when a block is converted to another type; the new block's field rules had been read as a list of allowed tags.
+      <br /><sub>Deep dive: <a href="https://playlikeboy.github.io/blog/converting-a-block-lost-its-bold">Converting a block lost its bold</a></sub>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/sveltejs/svelte/pull/19558">Svelte #19558</a></strong> <sub>In review</sub><br />
@@ -111,7 +114,7 @@ A few contributions that show the kind of problems I like solving:
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://campusloop.space/">CampusLoop</a></h3>
-      A verified student network across <strong>1,442 Indian colleges</strong>, with campus feeds, events, courses and PYQs, batch chat, and student streaks.
+      A social app for college students, with campus feeds, events, courses and PYQs, batch chat, and streaks. Anyone can join; a college email or GitHub Student Pack earns a verified tick. The directory lists <strong>35,352 colleges in 199 countries</strong>.
       <br /><sub>Next.js 16 · Neon · Drizzle · Upstash · Cloudflare Workers · Expo</sub>
     </td>
     <td width="50%" valign="top">
@@ -140,7 +143,7 @@ A few contributions that show the kind of problems I like solving:
     </td>
     <td width="50%" valign="top">
       <h3>Earlier builds</h3>
-      <a href="https://sopkit.github.io">SopKit</a> · <a href="https://indexfast.co">IndexFast</a> · <a href="https://scriptly.store">ScriptlyStore</a> · <a href="https://playlikeboy.github.io/projects">More projects & case studies</a>
+      <a href="https://sopkit.github.io">SopKit</a> · <a href="https://indexfast.co">IndexFast</a> · <a href="https://scriptly.store">ScriptlyStore</a> · <a href="https://playlikeboy.github.io/tomato-player/">Tomato Player</a> · <a href="https://playlikeboy.github.io/projects">More projects & case studies</a>
     </td>
   </tr>
 </table>
@@ -149,6 +152,12 @@ A few contributions that show the kind of problems I like solving:
 
 Technical notes from debugging and building real systems:
 
+- [The bus day that starts at 11 pm](https://playlikeboy.github.io/blog/service-days-and-daylight-saving)
+- [Zero is a time: bus stops that arrived at midnight](https://playlikeboy.github.io/blog/zero-is-a-time)
+- [The mirror was fine. We asked it for the wrong path.](https://playlikeboy.github.io/blog/registry-mirrors-asked-for-the-wrong-path)
+- [Convert to: and your bold text is gone](https://playlikeboy.github.io/blog/converting-a-block-lost-its-bold)
+- [a-w: the three letters missing from a charset pattern](https://playlikeboy.github.io/blog/one-letter-range-in-a-charset-regex)
+- [The road on this site is one division and some SVG](https://playlikeboy.github.io/blog/a-road-in-svg)
 - [Cutting 426 database round-trips per transit stop down to 176 in OneBusAway Maglev](https://playlikeboy.github.io/blog/block-lookup-memoization-in-maglev)
 - [Stopping unbounded DNS refresh amplification in Kmesh with client-go workqueues](https://playlikeboy.github.io/blog/deduplicating-dns-workqueues-in-kmesh)
 - [Isolating OCI referrers across repositories sharing identical digests in ORAS](https://playlikeboy.github.io/blog/isolating-oci-referrers-in-oras-backup)
@@ -157,6 +166,8 @@ Technical notes from debugging and building real systems:
 - [A nil pointer in Kmesh's CNI plugin, and the fallback that never ran](https://playlikeboy.github.io/blog/kmesh-cni-nil-crash)
 - [Ctrl+C in gemini-cli didn't cancel chat compression](https://playlikeboy.github.io/blog/cancelling-a-turn-in-gemini-cli)
 - [Designing IndexFast's MCP server for agents, not people](https://playlikeboy.github.io/blog/an-mcp-server-agents-can-use)
+
+[All posts](https://playlikeboy.github.io/blog) · [Timeline of merges, posts and launches](https://playlikeboy.github.io/timeline)
 
 ## Beyond the code
 
