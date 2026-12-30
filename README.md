@@ -195,6 +195,12 @@ Bugs I fixed, and what I learned running my own products:
 - **Joint Secretary, ACM BIT Mesra (2026–27):** built the student chapter's developer platform.
 - **Focus for 2027:** OneBusAway / Open Transit Software Foundation, Kiwix / openZIM, and CNCF projects including Kmesh and ORAS.
 
+## Exploring
+
+New technology I'm learning right now: **[Blood](https://github.com/anomalyco/blood)**, a language published in December 2026, and **[Rust](https://github.com/rust-lang/rust)**. Both refuse to compile a bug I fixed in a Go library. [See what they say](https://playlikeboy.github.io/exploring).
+
+Next on the list: [Sculta](https://github.com/wrong-nebula/sculta) (3D models), [Kiri](https://github.com/libracoder/kiri) (containers), [NoModem](https://github.com/jonathanmuller/NoModem) (4G without a modem), [llmfit](https://github.com/AlexsJones/llmfit) (local AI), [OpenAI Math](https://github.com/openai/math), [PhotoCraft](https://github.com/storytold/photocraft) (photo editing), [agent-browser](https://github.com/vercel-labs/agent-browser) and [LearnHarness](https://github.com/amosblomqvist/learnharness).
+
 ## Stack
 
 <p>
